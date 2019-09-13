@@ -15,6 +15,8 @@ Using Arduino we can easily make a plastic wrapping machine at a low cost. By us
 
 ## DIY Plastic Wrapping Machine
 
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/image%203.PNG)
+
 ## Uses :
 Plastic wrap is a polymer plastic film that is used to cover products. Plastic wrap is applied to tightly fit a product using a heat source that plastics the wrap to the particular dimensions of the product. Some of the more common uses of plastic wrapping machine includes:
 •	Securing boxes
