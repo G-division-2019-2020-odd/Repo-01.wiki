@@ -6,3 +6,38 @@ Plastic wrap is a form of food packaging consisting of a thin film of flexible, 
 
 Plastics are artificial polymers; that is, they consist of gigantic molecules formed by combining thousands of small molecules of the same kind into a long chain. These small molecules are known as monomers, and the process of combining them is known as polymerization. Natural polymers include such familiar substances assilk, rubber, and cotton. The first plastic used for wrapping was cellophane, another derivative of cellulose invented by the Swiss chemist Jacques Brandenberger in 1911. It had the advantage of being transparent, and was used for packaging as early as 1924. Cellophane was the most common form of plastic film made until 1963, when it was overtaken by polyethylene
 
+## Present Solution for the problem
+
+## DIY solution for the problem
+Using Arduino we can easily make a plastic wrapping machine at a low cost. By using 2 DC motors where we can use one motor to rotate the product and the other motor to rotate the plastic wrap.
+
+## DIY Plastic Wrapping Machine
+
+## Uses :
+Plastic wrap is a polymer plastic film that is used to cover products. Plastic wrap is applied to tightly fit a product using a heat source that plastics the wrap to the particular dimensions of the product. Some of the more common uses of plastic wrapping machine includes:
+•	Securing boxes
+•	Unitizing canned goods and beverages
+•	Providing additional product protection
+•	Tamper evident sealing
+•	Securing large pallet loads
+•	Combination packaging
+•	Promotional packaging and sampling
+
+Plastic wrapping machine has many applications across various industries. Not only it is easy to use, but it offers a wide range of benefits as well.
+➢ Protection
+when heat is applied to plastic wrap, it creates a very tight seal. This plastic seal then fully protects the plastic wrapped contents. Once sealed, the items are no longer vulnerable to the damage that can be caused by dust, dirt or moisture. Some types of plastic wrap even come with UV protection, to keep your products safe from the sun’s harmful rays.
+➢ Durability
+Plastic wrap is made from a very sturdy, durable plastic. It is difficult to tear or puncture. Unlike other materials, plastic wrap does not become brittle or weaken when it is in the sun or extreme cold. Once the plastic wrap has been heated and sealed over your objects, it will not loosen or sag.
+➢tampering
+Sinceplastic wrap both seals and holds its shape once applied, any tampering will be noticeable immediately. For this reason, many pharmaceutical companies now plastic wrap their products, as well as food manufacturers. Some types of plastic 
+wraps used by banks and government agencies change color when the plastic has been stretched, to show that the sealed items have been touched.
+➢ Affordability
+Compared to other packaging materials, plastic wrap can be a very affordable choice. It also is designed to minimize space; it keeps bundled items close together without the use of additional bulky materials, such as boxes. Space saved is money saved, both in storage and transport.
+➢Branding
+An added feature of plastic wrap is that it can be designed with colors, words, pictures and logos that promote your products. From your production floor until it reaches the end user, your product isn’t just wrapped in plastic—it’s wrapped in your brand. This is a marketing tool that can increase brand awareness, and make you more visible to your customers.
+➢ Preservation
+Many foods that need to be preserved, either for transport or to extend shelf life, are preserved in plastic wrap. Food-grade plastic wrap is a regular choice for food production companies.
+➢ Convenience
+The one item that most separates plastic wrap from other packaging materials is that is can be used for any size project. Small electrical wires are often plastic wrapped to prevent exposure to moisture. Game pieces, candies, and hardware can all be bunched and plastic wrapped. On the other end of the spectrum, plastic wrap kits are sold to weatherize boats and greenhouses. Freight on trailers and trains can be plastic wrapped for easier transport. Even entire buildings have been plastic wrapped to prevent chemical leaks or exposure from hazardous materials.
+        Table 1 Information Collected by various sources
+|Sr No||||
