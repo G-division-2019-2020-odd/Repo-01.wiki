@@ -34,6 +34,7 @@ Using Arduino we can easily make a plastic wrapping machine at a low cost. By us
 
 Plastic wrap is a polymer plastic film that is used to cover products. Plastic wrap is applied to tightly fit a product using a heat source that plastics the wrap to the particular dimensions of the product. Some of the more common uses of plastic wrapping machine includes:
 
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/image%205.PNG)
 
 Plastic wrapping machine has many applications across various industries. Not only it is easy to use, but it offers a wide range of benefits as well.
 ➢ Protectionwhen heat is applied to plastic wrap, it creates a very tight seal. This plastic seal then fully protects the plastic wrapped contents. Once sealed, the items are no longer vulnerable to the damage that can be caused by dust, dirt or moisture. Some types of plastic wrap even come with UV protection, to keep your products safe from the sun’s harmful rays.
