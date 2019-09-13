@@ -9,3 +9,5 @@
 |sl.no|question such as|answer|OFC|
 |--|----------------------------------------------------------------------------------|---------------------|------------|
 |1|aproximate dimension of the product|2x2x2|constraint|
+|2|what should be the height of the machine|3feet|constraint|
+|3|how much quantity of plastic shoould be stored in the machine|180m|constraint|
