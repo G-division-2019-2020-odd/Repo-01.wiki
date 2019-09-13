@@ -42,4 +42,14 @@ The one item that most separates plastic wrap from other packaging materials is 
         Table 1 Information Collected by various sources
 
 |Sr No|Components/Parts used|Mechanism/ Working principle identified|Links|
-
+|--|------------------------------------------------------|---------------------------------------------------|---------------------------------|
+|1|Arduino Uno R3|AVR ATmega328 microcontroller|https://en.m.wikipedia.org/wiki/Arduino_Uno|
+|2|L293D Motor driver|Allow DC motors to run forward or backward|http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield|
+||Battery of 9/12V|Electrochemistry|https://en.m.wikipedia.org/wiki/Jump_wire|
+||M3 and M4 nut and bolts|||
+||Jumper Wires |||
+||Arduino IDE|C programing and coding||
+||PVC pipes |||
+||Plastic Wrap |||
+||Foam board |||
+||30/60 RPM DC Motor|||
