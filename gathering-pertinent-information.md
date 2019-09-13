@@ -84,5 +84,33 @@ Cost Estimation
 * Length: 68.6 mm
 * Width: 53.4 mm
 * Weight: 25 g
-	
+       
+	### L293D 
+* Supply Voltage Range 4.5V to 36V
+* 600-mA Output current capability per driver
+* Separate Input-logic supply
+* It can drive small DC-geared motors, bipolar stepper motor.
+* Pulsed Current 1.2-A Per Driver
+* Thermal Shutdown
+* Internal ESD Protection
+* High-Noise-Immunity Inputs
+   ###  60/30 Rpm DC Motors
+ *  DC supply: 4 to 12V
+* RPM: 60 at 12V
+* Total length: 46mm
+* Motor diameter: 36mm
+* Motor length: 25mm
+* Brush type: Precious metal
+* Gear head diameter: 37mm
+* Gear head length: 21mm
+* Output shaft: Centred
+* Shaft diameter: 6mm
+* Shaft length: 22mm
+* Gear assembly: Spur
+* Motor weight: 100gms
+  
+  
 
+### Jumper Wires
+
+A jumper wire is an electrical wire or group of them in a cable, with connector or pin at each end which is normally used to interconnect the components of a bread board or other prototype or test a circuit, internally or with other equipment or components, without soldering.
