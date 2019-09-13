@@ -8,10 +8,18 @@
 
 |sl.no|question such as|answer|OFC|
 |--|----------------------------------------------------------------------------------|---------------------|------------|
-|1|aproximate dimension of the product|2x2x2|constraint|
+|1|approximate dimension of the product|2x2x2|constraint|
 |2|what should be the height of the machine|3feet|constraint|
-|3|how much quantity of plastic shoould be stored in the machine|180m|constraint|
-|4|packing rduct shoud be in which shae|tetrapack|objective|
-|5|what shoud be the cost of machine|3000|costraint|
-|6|what should be the size f machine|1.5x1.5x1.5feet|costraint|
-|7|what should be the shape of the machine|rectangle|bjective|
+|3|how much quantity of plastic should be stored in the machine|180m|constraint|
+|4|packing product should be in which shape|tetrapack|objective|
+|5|what should be the cost of machine|3000|costraint|
+|6|what should be the size f machine|1.5x1.5x1.5feet|constraint|
+|7|what should be the shape of the machine|rectangle|objective|
+|8|how should be the machine to be controlled|wireless|function|
+|9|how many boxes should be packed simultaneousy|1|constraint|
+|10|wrapping plastic should be transparent or printed|transparent|constraint|
+|11|whether notification should be given by machine after packing|yes|function|
+|12|whether the machine should be portable|yes|objective|
+|13|do you want the machine to have a power backup|yes|function|
+|14|what requirements should be expected from the customer |low cost|objective|
+|15|packing should be in which dimension||cylindrica|objective|
