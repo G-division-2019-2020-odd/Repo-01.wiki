@@ -45,11 +45,24 @@ The one item that most separates plastic wrap from other packaging materials is 
 |--|------------------------------------------------------|---------------------------------------------------|---------------------------------|
 |1|Arduino Uno R3|AVR ATmega328 microcontroller|https://en.m.wikipedia.org/wiki/Arduino_Uno|
 |2|L293D Motor driver|Allow DC motors to run forward or backward|http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield|
-||Battery of 9/12V|Electrochemistry|https://en.m.wikipedia.org/wiki/Jump_wire|
-||M3 and M4 nut and bolts|||
-||Jumper Wires |||
-||Arduino IDE|C programing and coding||
-||PVC pipes |||
-||Plastic Wrap |||
-||Foam board |||
-||30/60 RPM DC Motor|||
+|3|Battery of 9/12V|Electrochemistry|https://en.m.wikipedia.org/wiki/Jump_wire|
+|4|M3 and M4 nut and bolts|||
+|5|Jumper Wires |||
+|6|Arduino IDE|C programing and coding||
+|7|PVC pipes |||
+|8|Plastic Wrap |||
+|9|Foam board |||
+|10|30/60 RPM DC Motor|||
+
+Cost Estimation
+
+|Sr. No.|Components/Parts|Retail Price(Rs)|Online Price(Rs)|
+|--|--------------------------|-----|------|
+||Arduino UNO R3|500|400|
+||L293D Motor drive|200|150|
+||60/30 Rpm DC Motors|350|400|
+||Jumper wires|50|50|
+||Battery of 9/12V|25||
+||PVC pipes|20||
+||Plastic Wrap|150||
+||Foam Board |100||
