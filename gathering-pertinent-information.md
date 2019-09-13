@@ -58,11 +58,11 @@ Cost Estimation
 
 |Sr. No.|Components/Parts|Retail Price(Rs)|Online Price(Rs)|
 |--|--------------------------|-----|------|
-||Arduino UNO R3|500|400|
-||L293D Motor drive|200|150|
-||60/30 Rpm DC Motors|350|400|
-||Jumper wires|50|50|
-||Battery of 9/12V|25||
-||PVC pipes|20||
-||Plastic Wrap|150||
-||Foam Board |100||
+|1|Arduino UNO R3|500|400|
+|2|L293D Motor drive|200|150|
+|3|60/30 Rpm DC Motors|350|400|
+|4|Jumper wires|50|50|
+|5|Battery of 9/12V|25||
+|6|PVC pipes|20||
+|7|Plastic Wrap|150||
+|8|Foam Board |100||
