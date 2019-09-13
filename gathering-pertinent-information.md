@@ -111,7 +111,10 @@ Cost Estimation
 * Thermal Shutdown
 * Internal ESD Protection
 * High-Noise-Immunity Inputs
+
    ###  60/30 Rpm DC Motors
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/image%209.PNG)
+
  *  DC supply: 4 to 12V
 * RPM: 60 at 12V
 * Total length: 46mm
