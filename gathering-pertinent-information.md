@@ -101,6 +101,8 @@ Cost Estimation
 * Weight: 25 g
        
 	### L293D 
+
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/image8.PNG)
 * Supply Voltage Range 4.5V to 36V
 * 600-mA Output current capability per driver
 * Separate Input-logic supply
