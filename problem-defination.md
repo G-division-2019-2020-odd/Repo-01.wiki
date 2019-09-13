@@ -5,3 +5,7 @@
 * Sushma(734) aakash(715)
 * Clients: vinay talageri
 *  users: customer
+
+|sl.no|question such as|answer|OFC|
+|--|----------------------------------------------------------------------------------|---------------------|------------|
+|1|aproximate dimension of the product|2x2x2|constraint|
