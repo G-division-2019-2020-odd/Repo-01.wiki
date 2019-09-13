@@ -33,9 +33,6 @@ Plastic wrap is a polymer plastic film that is used to cover products. Plastic w
 •	Combination packaging
 •	Promotional packaging and sampling
 
-
-
-
 Plastic wrapping machine has many applications across various industries. Not only it is easy to use, but it offers a wide range of benefits as well.
 ➢ Protectionwhen heat is applied to plastic wrap, it creates a very tight seal. This plastic seal then fully protects the plastic wrapped contents. Once sealed, the items are no longer vulnerable to the damage that can be caused by dust, dirt or moisture. Some types of plastic wrap even come with UV protection, to keep your products safe from the sun’s harmful rays.
 
