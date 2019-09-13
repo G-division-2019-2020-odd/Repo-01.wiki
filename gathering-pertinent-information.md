@@ -83,6 +83,7 @@ Cost Estimation
 
 
 ### Arduino UNO R3
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/image%207.PNG)
 
 * Microcontroller: Microchip ATmega328P [7]
 * Operating Voltage: 5 Volts
