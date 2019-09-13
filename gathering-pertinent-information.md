@@ -133,4 +133,5 @@ Cost Estimation
 
 ### Jumper Wires
 
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/image%2010.PNG)
 A jumper wire is an electrical wire or group of them in a cable, with connector or pin at each end which is normally used to interconnect the components of a bread board or other prototype or test a circuit, internally or with other equipment or components, without soldering.
