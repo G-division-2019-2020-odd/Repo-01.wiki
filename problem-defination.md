@@ -38,3 +38,10 @@
 * Machine must be made safe
 * should be ecofriendly
 
+## Identify client's objectives
+|sl.no|objectives|
+|----|--------------|
+|1|objectives|
+|2|portability|
+|3|aesthetics|
+|4|light and weight|
