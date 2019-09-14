@@ -53,3 +53,21 @@
 |user friendly|1|0|1|1|3|
 |portable|1|0|1|1|3|
 |automatic|1|0|0|0|1|
+
+## 1.2 Identify the constarints
+* the cost of wrapping shuld not exceed Rs.20
+* The wrapped box shuld not exceed 2.6kg
+
+## Problem definatiom version 1.3
+Design a wrapping machine for customer shuld be satisfied, shuld be easy 
+Aesthatic to the customer with budget of Rs.150 it shuld be terrain portable 
+
+
+
+
+## Problem defination 1.3
+Design a wrapping machine for customer shuld be satisfied, shuld be easy to use aesthatic to the customer of Rs 150 it shuld be terrain portable
+
+
+
+
