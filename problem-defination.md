@@ -34,8 +34,7 @@
 |3|based on type of plastic used in wrapping|it should carry more weight|
 
 ### 1.1 prepare a list of design objectives 
+* machine should be light and weight
+* Machine must be made safe
+* should be ecofriendly
 
-objectives 
-a. Machine must be made safe
-b.sh0uld be ecofriendly
-c.machine should be light and weight
