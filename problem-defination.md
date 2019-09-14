@@ -32,3 +32,10 @@
 |1|based on the weight of the wrapped box the customer can easily carry|the total weight should not exceed 2.6kg|
 |2|cost of product wrapping in the market|cost of wrapping should be within 200|
 |3|based on type of plastic used in wrapping|it should carry more weight|
+
+### 1.1 prepare a list of design objectives 
+
+objectives 
+a. Machine must be made safe
+b.sh0uld be ecofriendly
+c.machine should be light and weight
