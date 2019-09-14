@@ -23,3 +23,5 @@
 |13|do you want the machine to have a power backup|yes|function|
 |14|what requirements should be expected from the customer |low cost|objective|
 |15|packing should be in which dimension|cylindrica|objective|
+
+## Following was ther information obtained through basic research and customer interaction
