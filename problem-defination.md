@@ -24,4 +24,11 @@
 |14|what requirements should be expected from the customer |low cost|objective|
 |15|packing should be in which dimension|cylindrica|objective|
 
-## Following was ther information obtained through basic research and customer interaction
+## Following was ther information obtained through
+ basic research and customer interaction
+
+|sl.no|observation and survey|requirements|
+|---|----------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+|1|based on the weight of the wrapped box the customer can easily carry|the total weight should not exceed 2.6kg|
+|2|cost of product wrapping in the market|cost of wrapping should be within 200|
+|3|based on type of plastic used in wrapping|it should carry more weight|
