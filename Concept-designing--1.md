@@ -60,6 +60,8 @@
 |2||notify completion of drawing|
 |3|unload the tetrapack product||
 
+# Glass box
+
 # Mean table
 |sl.no| functions| Mean 1| Mean 2| Mean 3| Mean 4|
 |---|----------------|----------------|----------------|---------------------|----------------------|
