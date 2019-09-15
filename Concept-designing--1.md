@@ -36,7 +36,7 @@
 
 
 ##  Use case:hold/ display
-|steps|### user action|### machine actions|
+|steps|### user action| machine actions|
 |------|-----------------|----------------------------|
 |1||indication for insertion of plastic|
 |2|load product||
@@ -51,5 +51,13 @@
 |3|enter the dimension of the product||
 |4||read the dimension|
 |5||send dimension data to a wrapping section|
+
+
+## Use case :Draw
+|steps|user action|machine action|
+|---|-----------------|-----------------------------|
+|1||pack the tetra pack product |
+|2||notify completion of drawing|
+|3|unload the tetrapack product||
 
 
