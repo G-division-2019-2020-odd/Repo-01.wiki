@@ -34,3 +34,22 @@
 |3|turn off the device||
 |4||cut power supply from all the electronic components |
 
+
+##  Use case:hold/ display
+|steps|### user action|### machine actions|
+|------|-----------------|----------------------------|
+|1||indication for insertion of plastic|
+|2|load product||
+|3|enter the dimension|accept the product|
+|4||indication for insertion f product|
+
+## Use case:Read user input
+|steps|user action|machine action|
+|---|--------------------------|---------------------------------|
+|1||indicate ready for wrapping|
+|2||indicate to enter the product|
+|3|enter the dimension of the product||
+|4||read the dimension|
+|5||send dimension data to a wrapping section|
+
+
