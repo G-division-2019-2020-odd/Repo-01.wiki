@@ -60,4 +60,12 @@
 |2||notify completion of drawing|
 |3|unload the tetrapack product||
 
+# Mean table
+|sl.no| functions| Mean 1| Mean 2| Mean 3| Mean 4|
+|---|----------------|----------------|----------------|---------------------|----------------------|
+|1|Accepting signa|wifi|bluetooth|RF module|Zigbee|
+|2|power supply|battery|solar battery|electricity|Battery cell|
+|3|user input|key board|voice|bluetooth|joystick|
+|4|Indication|sound|alaram|buzzer||
+
 
