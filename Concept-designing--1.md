@@ -15,3 +15,8 @@
 |wireless control|mechanical energy|
 |electrical energy|sound energy|
 |product without label|product with label|
+
+### black box  daigram
+
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/vv.PNG)
+
