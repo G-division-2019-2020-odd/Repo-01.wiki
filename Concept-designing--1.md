@@ -20,3 +20,17 @@
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/vv.PNG)
 
+# Interaction   of customer  and machine
+## Use cases identifiedturning on off
+* hold product and plastic
+*  read user input
+*  draw pattern
+
+## 1.Use case:on and off
+|steps|user action|machine action|
+|-------------------|---------------------------|----------------------------------------------------------------------------|
+|1|turn on the machine ||
+|2||supply power to all electronic components |
+|3|turn off the device||
+|4||cut power supply from all the electronic components |
+
