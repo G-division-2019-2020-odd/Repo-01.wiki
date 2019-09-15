@@ -62,6 +62,8 @@
 
 # Glass box
 
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/glassbox.PNG)
+
 # Mean table
 |sl.no| functions| Mean 1| Mean 2| Mean 3| Mean 4|
 |---|----------------|----------------|----------------|---------------------|----------------------|
