@@ -67,7 +67,7 @@
 # Mean table
 |sl.no| functions| Mean 1| Mean 2| Mean 3| Mean 4|
 |---|----------------|----------------|----------------|---------------------|----------------------|
-|1|Accepting signa|wifi|bluetooth|RF module|Zigbee|
+|1|Accepting signa|wifi|bluetooth|RF module![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/bluetooth.PNG)|Zigbee|
 |2|power supply|battery|solar battery|electricity|Battery cell|
 |3|user input|key board|voice|bluetooth|joystick|
 |4|Indication|sound|alaram|buzzer||
