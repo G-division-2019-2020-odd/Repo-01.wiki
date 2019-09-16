@@ -53,12 +53,12 @@
 |5||send dimension data to a wrapping section|
 
 
-## Use case :Draw
+## Use case :reloading
 |steps|user action|machine action|
 |---|-----------------|-----------------------------|
 |1||pack the tetra pack product |
 |2||notify completion of drawing|
-|3|unload the tetrapack product||
+|3|reload the tetrapack product||
 
 # Glass box
 
