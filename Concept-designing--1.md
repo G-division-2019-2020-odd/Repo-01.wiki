@@ -35,7 +35,7 @@
 |4||cut power supply from all the electronic components |
 
 
-##  Use case:hold/ display
+##  Use case:display
 |steps|### user action| machine actions|
 |------|-----------------|----------------------------|
 |1||indication for insertion of plastic|
