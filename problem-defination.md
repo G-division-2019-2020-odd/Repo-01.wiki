@@ -49,12 +49,13 @@
 |6|automatic|
 
 # 1.1 pair wise comparison chart
-|Goal|automatic|cost efficient|user friendly|portable|score|
-|----------|----------|--------|-----------|------------|------------------|
-|cost efficient|1|1|1|1|4|
-|user friendly|1|0|1|1|3|
-|portability|1|0|1|1|3|
-|automatic|1|0|0|0|1|
+|Goal|automatic|cost efficient|user friendly|portable|light and weight|score|
+|----------|----------|--------|-----------|------------|------------------|----|
+|cost efficient|1|1|1|1|1|5|
+|user friendly|1|0|1|1|1|4|
+|portability|1|0|1|1|0|3|
+|automatic|1|0|1|0|1|0|3|
+|lightand weight|0|0|1|1|1|3|
 
 ## 1.2 Identify the constarints
 * the cost of wrapping shuld not exceed Rs.20
