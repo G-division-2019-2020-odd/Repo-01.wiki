@@ -70,7 +70,7 @@
 |1|Accepting signa|wifi![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/wifi.PNG)|bluetooth![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/bloo.PNG)|RF module![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/bluetooth.PNG)|Zigbee![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/zig.PNG)|
 |2|power supply|battery|solar battery![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/solar.PNG)|electricity![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/elec.PNG)|Battery cell|
 |3|Indication|sound![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/sound.PNG)|alaram|buzzer![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/buzzer.PNG)|visual dispay![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/visual.PNG)|
-|4|dc motor|clock wise![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/forward.PNG)||anti clock wise||
+|4|dc motor|clock wise![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/forward.PNG)||anti clock wise![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/backward.PNG)||
 |5|grip|||||
 
 
