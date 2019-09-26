@@ -41,17 +41,19 @@
 ## Identify client's objectives
 |sl.no|objectives|
 |----|--------------|
-|1|objectives|
+|1|cost efficient|
 |2|portability|
 |3|aesthetics|
 |4|light and weight|
+|5|user friendly|
+|6|automatic|
 
 # 1.1 pair wise comparison chart
 |Goal|automatic|cost efficient|user friendly|portable|score|
 |----------|----------|--------|-----------|------------|------------------|
 |cost efficient|1|1|1|1|4|
 |user friendly|1|0|1|1|3|
-|portable|1|0|1|1|3|
+|portability|1|0|1|1|3|
 |automatic|1|0|0|0|1|
 
 ## 1.2 Identify the constarints
