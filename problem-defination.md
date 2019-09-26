@@ -54,7 +54,7 @@
 |cost efficient|1|1|1|1|1|5|
 |user friendly|1|0|1|1|1|4|
 |portability|1|0|1|1|0|3|
-|automatic|1|0|1|0|1|0|3|
+|automatic|1|0|1|1|1|3|
 |lightand weight|0|0|1|1|1|3|
 
 ## 1.2 Identify the constarints
