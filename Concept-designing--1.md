@@ -18,6 +18,8 @@
 
 ### black box  daigram
 
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Black%20Box.png)
+
 
 
 # Interaction   of customer  and machine
