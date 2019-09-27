@@ -23,6 +23,8 @@
 |13|do you want the machine to have a power backup|yes|function|
 |14|what requirements should be expected from the customer |low cost|objective|
 |15|packing should be in which dimension|cylindrica|objective|
+|16|do you want the machine to be enabled for combinations packagaing|yes|function|
+|17|how do you want the machine to be controlled|bluetooth|function|
 
 ## Following was ther information obtained through
 ##  basic research and customer interaction
