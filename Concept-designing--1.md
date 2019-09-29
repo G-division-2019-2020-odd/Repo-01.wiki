@@ -82,10 +82,15 @@
 
 # Concept designs
 
-## design 
+## design  1
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Capture%201.PNG)
 
 ## Design 2
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/capture%202.jpeg)
+
+## design 3
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Capture%203.PNG)
+
+
 
 
