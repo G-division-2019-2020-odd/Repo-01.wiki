@@ -28,6 +28,7 @@
 |-ve score|0|7|26|datum|
 |total score|29|15|-26|datum|
 ## the best concept selected is DESIGN 1
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Capture%201.PNG)
 
 # justification
 |design idea no.|objective|score given|justification|
