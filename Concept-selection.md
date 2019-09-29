@@ -27,6 +27,7 @@
 |+ve sc0re|29|22|3|datum|
 |-ve score|0|7|26|datum|
 |total score|29|15|-26|datum|
+## the best concept selected is DESIGN 1
 
 # justification
 |design idea no.|objective|score given|justification|
