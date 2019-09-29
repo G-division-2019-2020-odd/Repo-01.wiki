@@ -33,10 +33,13 @@
 |----|-----------|---------------|----------------------------------------------------------------------------------------------------------|
 |1|saftey|+|it holds the product with the help of grippers that holds that holds the product firmly|
 ||portability|+|it can be moved easily with the help of pulley system|
-||cost efficient|+|effective as it requires parts that are easy to make and available|
+||cost efficient|+|effective as it requires parts that are easy to make and available compare to design 2|
 ||user friendly|+|it is easy to use for customer|
-|||||
+||aesthetics|||
 |2|saftey|+|it hods the product with the help of grippers|
-||portability|
+||portability|-|it requires  support for system to be placed|
+||cost efficient|+|effective as it required parts that are easy t make and available|
+||user friendly|+|it is easy to use for customer|
+||aesthetics|||
 
  
