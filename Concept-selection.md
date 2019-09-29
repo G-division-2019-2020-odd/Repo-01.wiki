@@ -23,7 +23,7 @@
 |portability|+|-|-|datum|
 |cost efficient|+|+|-|datum|
 |user friendly|+|+|+|datum|
-|aesthetics|++|+|-|datum|
-|+ve sc0re|
-|-ve score|
-|total|
+|aesthetics|+|+|-|datum|
+|+ve sc0re|29|22|3|datum|
+|-ve score|0|7|26|datum|
+|total score|29|15|-26|datum|
