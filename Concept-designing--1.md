@@ -91,6 +91,11 @@
 ## design 3
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Capture%203.PNG)
 
+## design 4
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Capture%204.PNG)
+
+
+
 
 
 
