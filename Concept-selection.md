@@ -27,3 +27,5 @@
 |+ve sc0re|29|22|3|datum|
 |-ve score|0|7|26|datum|
 |total score|29|15|-26|datum|
+
+# justification
