@@ -72,7 +72,7 @@
 |1|Accepting signa|wifi![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/wifi.PNG)|bluetooth![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/bloo.PNG)|RF module![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/bluetooth.PNG)|Zigbee![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/zig.PNG)|
 |2|power supply|battery|solar battery![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/solar.PNG)|electricity![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/elec.PNG)|Battery cell|
 |3|Indication|sound![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/sound.PNG)|alaram|buzzer![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/buzzer.PNG)|visual dispay![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/visual.PNG)|
-|4|motion|dc motor|stepper motor|servo motor||
+|4|motion|dc motor|stepper motor![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/stepper.PNG)|servo motor||
 |5|holding unit|two jaw grip![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/2%20jaw%20gripper.png)|3 jaw chuck![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/3%20jaw%20gripper%20(CHUCK).png)|pneumatic![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/2%20jaw%20gripper%20pneumatic.png)|vise![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/vise%20clamp.png)|
 
 
