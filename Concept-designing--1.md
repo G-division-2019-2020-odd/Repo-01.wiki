@@ -80,4 +80,8 @@
 |4|motion|dc motor![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/backward.PNG)|stepper motor![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/stepper.PNG)|servo motor![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/servo.PNG)||
 |5|holding unit|two jaw grip![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/2%20jaw%20gripper.png)|3 jaw chuck![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/3%20jaw%20gripper%20(CHUCK).png)|pneumatic![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/2%20jaw%20gripper%20pneumatic.png)|vise![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/vise%20clamp.png)|
 
+# Concept designs
+
+## design 1
+
 
