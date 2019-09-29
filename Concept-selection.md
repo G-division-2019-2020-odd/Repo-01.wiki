@@ -41,5 +41,10 @@
 ||cost efficient|+|effective as it required parts that are easy t make and available|
 ||user friendly|+|it is easy to use for customer|
 ||aesthetics|||
+|3|saftey|-|the system is not safe as product may slide and fall from the gripper|
+||portability|-|it requires support for  system to be placed|
+||cost efficient|as it consists of lot of different structures for support and rotating|
+||user friendly|+|it is easy to use for customer|
+||aesthetics||| 
 
  
