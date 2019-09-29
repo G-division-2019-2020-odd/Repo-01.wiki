@@ -29,6 +29,6 @@
 |total score|29|15|-26|datum|
 
 # justification
-|design idea no.|objective|objective|score given|justification|
+|design idea no.|objective|score given|justification|
 |----|-----------|---------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
 |1|saftey|+|it holds the product with the help of grippers that holds that holds the object firmly|
