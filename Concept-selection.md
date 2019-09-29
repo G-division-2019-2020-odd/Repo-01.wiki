@@ -32,3 +32,9 @@
 |design idea no.|objective|score given|justification|
 |----|-----------|---------------|----------------------------------------------------------------------------------------------------------|
 |1|saftey|+|it holds the product with the help of grippers that holds that holds the object firmly|
+||portability|+|it can be moved easily with the help of pulley system|
+||cost efficient|+|effective as it requires parts that are easy to make and available|
+||user friendly|+|it is easy to use for customer|
+|||||
+
+ 
