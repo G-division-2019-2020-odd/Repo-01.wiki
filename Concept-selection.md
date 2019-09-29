@@ -19,11 +19,11 @@
 ## PUGH CHART
 |OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------------|---------------|--------------|-------------|--------------|
-|Saftey|
-|portability|
-|cost efficient|
-|user friendly|
-|aesthetics|
+|Saftey|+|+|-|datum|
+|portability|+|-|-|datum|
+|cost efficient|+|+|-|datum|
+|user friendly|+|+|+|datum|
+|aesthetics|++|+|-|datum|
 |+ve sc0re|
 |-ve score|
 |total|
