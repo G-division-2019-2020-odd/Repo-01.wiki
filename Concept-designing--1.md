@@ -20,7 +20,9 @@
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Black%20Box.png)
 
-## ## Function tree
+## #Function tree
+
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/function%20tree.PNG)
 
 
 
