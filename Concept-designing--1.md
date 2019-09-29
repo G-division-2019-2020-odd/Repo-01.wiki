@@ -84,4 +84,7 @@
 
 ## design 1
 
+## Design 2
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/IMG_20190927_153215.jpeg)
+
 
