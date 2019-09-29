@@ -72,6 +72,7 @@ Aesthatic to the customer with budget of Rs.150 it shuld be terrain portable
 
 ## Problem defination 1.3
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/1.3.PNG)
+
 Design a wrapping machine for customer shuld be satisfied, shuld be easy to use aesthatic to the customer of Rs 150 it shuld be terrain portable
 
 
