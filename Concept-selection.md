@@ -48,5 +48,17 @@
 ||cost efficient|as it consists of lot of different structures for support and rotating|
 ||user friendly|+|it is easy to use for customer|
 ||aesthetics||| 
+## 5. clustering of sub functions and functions to be sub system in function tree
+## 6.identified list of subsystem
+* indication unit
+* placing unit
+* storing unit
+* wrapping unit
+
+## 7.system interaction details
+## * indication unit 
+
+
+
 
  
