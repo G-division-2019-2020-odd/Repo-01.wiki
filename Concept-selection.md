@@ -56,7 +56,8 @@
 * wrapping unit
 
 ## 7.system interaction details
-## * indication unit 
+## * indication unit
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/indication.PNG) 
 
 
 
