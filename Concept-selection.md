@@ -61,6 +61,7 @@
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/placing.PNG) 
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/wrapping.PNG)
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/12.PNG)
 
 
 
