@@ -49,8 +49,7 @@
 ||user friendly|+|it is easy to use for customer|
 ||aesthetics||| 
 ## 5. clustering of sub functions and functions to be sub system in function tree
-![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/Capture.PNG)
-## 6.identified list of subsystem
+6.identified list of subsystem
 * indication unit
 * placing unit
 * storing unit
