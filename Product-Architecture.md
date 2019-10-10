@@ -58,8 +58,8 @@
 ## 7.system interaction details
 ## * indication unit
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/indication%20(1).png)
-![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/placing.PNG) 
-![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/wrapping.PNG)
+ 
+
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/12.PNG)
 
 
