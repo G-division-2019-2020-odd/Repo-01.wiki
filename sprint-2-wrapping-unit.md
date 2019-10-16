@@ -3,6 +3,8 @@
 ## flow chart of wrapping unit
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/wrapping%2066.PNG)
 
+## bill of material
+
 
 |sl.no|part name|material used|description about the part|quality|fabrication|
 |-----------------|------------------------------|-----------------|----------------------|--------------------|-------------------------|
