@@ -17,6 +17,7 @@
 |9|rack|polythene|-|1|-|
 |10|pinion|polythene|-|1|-|
 |11|adapter|-|12,2A|1|-|
+|12|relay|-|dual|2|-|
 
 
 
