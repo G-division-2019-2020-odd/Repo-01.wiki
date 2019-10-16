@@ -13,7 +13,10 @@
 |5|base|acrelic sheet|2.5feet length 2cm thickness|1|cutting|
 |6|L clamps|metal|1/2 inch|4|joining|
 |7|nuts and bolts|metal|1/2 inch|50|-|
-
+|8|c clamp|aluminium|10cm|4|drilling|
+|9|rack|polythene|-|1|-|
+|10|pinion|polythene|-|1|-|
+|11|adapter|-|12,2A|1|-|
 
 
 
