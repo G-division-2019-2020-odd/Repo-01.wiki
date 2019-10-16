@@ -5,11 +5,16 @@
 
 
 |sl.no|part name|material used|description about the part|quality|fabrication|
-|-----------------|----------------------|-----------------|----------------------|--------------------|-------------------------|
+|-----------------|------------------------------|-----------------|----------------------|--------------------|-------------------------|
 |1|arduino mega 250|-|54 pins|1|-|
 |2|dc motor|-|10 RPM|4|-|
 |3|rubber grip|-|50mm|2|-|
-|4|rod|-|20cm|1|welding|
+|4|rod|steel|20cm length and radius 0.5cm|1|welding|
+|5|base|acrelic sheet|2.5feet length 2cm thickness|1|cutting|
+|6|L clamps|metal|1/2 inch|4|joining|
+|7|nuts and bolts|metal|1/2 inch|50|-|
+
+
 
 
 ## circuit of wrapping unit
