@@ -18,5 +18,6 @@
 |6|bread board|-|tiny bread board|1|-|
 
 ## 3d model
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/A2.jpeg)
 
 
