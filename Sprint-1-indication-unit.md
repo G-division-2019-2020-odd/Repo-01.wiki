@@ -17,4 +17,6 @@
 |5|diode|-|5v|1|-|
 |6|bread board|-|tiny bread board|1|-|
 
+## 3d model
+
 
