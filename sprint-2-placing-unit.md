@@ -1,4 +1,5 @@
 # flow chart of placing unit
+![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/S.PNG)
 
 # # Bill of material
 ![](https://github.com/G-division-2019-2020-odd/Repo-01/blob/master/last%20one.PNG)
