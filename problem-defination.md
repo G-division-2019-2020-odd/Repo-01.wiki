@@ -15,16 +15,16 @@
 |5|what should be the cost of machine|3000|costraint|
 |6|what should be the size f machine|1.5x1.5x1.5feet|constraint|
 |7|what should be the shape of the machine|rectangle|objective|
-|8|how should be the machine to be controlled|wireless|function|
+|8|how should be the machine to be controlled|led buttons|function|
 |9|how many boxes should be packed simultaneousy|1|constraint|
 |10|wrapping plastic should be transparent or printed|transparent|constraint|
 |11|whether notification should be given by machine after packing|yes|function|
 |12|whether the machine should be portable|yes|objective|
-|13|do you want the machine to have a power backup|yes|function|
+|13|do you want the machine to have a power backup|no|function|
 |14|what requirements should be expected from the customer |low cost|objective|
-|15|packing should be in which dimension|cylindrica|objective|
+|15|packing should be in which dimension|tetrapack|objective|
 |16|do you want the machine to be enabled for combinations packagaing|yes|function|
-|17|how do you want the machine to be controlled|bluetooth|function|
+|17|how do you want the machine to be controlled|through led|function|
 
 ## Following was ther information obtained through
 ##  basic research and customer interaction
